@@ -1,0 +1,69 @@
+
+0. OpenShift Architecture and Components
+Architecture
+Infrastructure components
+Core Concepts
+Networking
+1. Builds
+Source-to-Image (S2I)
+Pipeline
+Docker
+Custom
+Build Input / Output
+Build Triggers
+Build Hooks and Run Policy
+2. Image Streams
+Docker Registry, Docker Image, Docker Image Tag, Docker Image ID
+Image Stream Images, Image Stream Tags, Image Stream Change Triggers, Image Stream Tags, Image Stream Mappings
+Configuring and Working With Image Streams
+3. Deployments
+Deployment Configuration
+Deployment Triggers
+Rolling Deployment Strategy
+Cannary Deployment Strategy
+Recreate Deployment Strategy
+Blue-Green Deployment Strategy
+A/B Deployment Strategy
+Lifecycle Hooks
+Manual and Automatic Rollback
+4. Health checks
+Liveness Probe
+Readiness Probe
+5. Services and Routes
+Service
+Service externalIPs
+Service ingressIPs
+Service NodePort
+Service Proxy Mode
+Router Plugins
+Path Based Routes
+Secured Routes (Edge Termination, Passthrough Termination, Re-encryption Termination)
+Route Sharding
+Load-Balencing Strategy
+Alternate Backends and Weights
+6. Horizontal Pod Autoscaling
+Horizontal Pod Autoscaler
+Autoscaling for CPU Utilisation
+Autoscaling for Memory Utilisation
+7. Volumes, Secrets, and ConfigMaps
+Adding, Updating, Listing, and Removing Volumes
+Properties of Secrets, Creating and Updating Secrets
+Secrets in Volumes and Environment Variables
+Image Pull Secrets and Source Clone Secrets
+Creating ConfiMaps from Directories, Files, and Literal Values
+ConfigMap Use Cases
+8. Persistent Volumes, and Persistent Volume Claims
+Requesting Storage
+Volume and Claim Binding
+Claims as Volumes in Pods
+Volume and Claim Pre-Binding
+
+9. Statefulsets, and Daemonsets
+
+10. Jobs, and Cron Jobs
+
+11. Users, Groups and Policies
+
+12. Security Context Constraints (SCC)
+
+13. Service Account Creation and Usage
